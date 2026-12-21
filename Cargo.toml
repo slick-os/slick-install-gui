@@ -1,0 +1,8 @@
+[package]
+name = "slick-install-gui"
+version = "0.1.0"
+edition = "2021"
+description = "GTK4 graphical installer for SlickOS"
+
+[dependencies]
+gtk4 = { version = "0.9", features = ["v4_14"] }
